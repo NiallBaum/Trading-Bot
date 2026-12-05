@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04 21:15:58 UTC",
+  "last_updated": "2026-12-05 02:57:22 UTC",
   "starting_balance": 2000.0,
   "cash_balance": 0.0,
   "equity": 2286.23,
@@ -310,7 +310,7 @@
     "[NVDA] ERROR: float division by zero",
     "[TSLA] ERROR: float division by zero",
     "[META] ERROR: float division by zero",
-    "[VOD.L] BUY at \u00a3106.20 | Shares: 21.5276 | Stop: \u00a3104.61",
+    "[VOD.L] Holding | Live \u00a3106.20 | Entry \u00a3106.20 | Unrealized \u00a30.00",
     "[BARC.L] ERROR: float division by zero",
     "[HSBA.L] ERROR: float division by zero"
   ],
