@@ -1,5 +1,5 @@
 {
-  "balance": 0.0,
+  "balance": 2398.1735851172366,
   "positions": {
     "META": {
       "entry_price": 615.7949829101562,
@@ -54,12 +54,6 @@
       "size": 0.0,
       "stop_loss": 352.3147927856445,
       "entry_time": "2026-07-09 19:19:03 UTC"
-    },
-    "VOD.L": {
-      "entry_price": 106.19999694824219,
-      "size": 21.527590530675372,
-      "stop_loss": 104.60699699401856,
-      "entry_time": "2026-12-04 21:15:58 UTC"
     }
   },
   "last_candle_time": {
@@ -74,8 +68,8 @@
     "HSBA.L": "2026-07-09 16:15:00+01:00",
     "MSFT": "2026-07-09 13:45:00-04:00"
   },
-  "total_trades": 26,
-  "wins": 14,
+  "total_trades": 27,
+  "wins": 15,
   "losses": 12,
   "closed_trades": [
     {
@@ -362,6 +356,17 @@
       "size": 19.424215020719895,
       "pnl_gbp": 6.798445618252117,
       "pnl_pct": 0.29825179264768753,
+      "reason": "Price dropped below EMA20"
+    },
+    {
+      "ticker": "VOD.L",
+      "entry_time": "2026-12-04 21:15:58 UTC",
+      "exit_time": "2026-12-11 06:15:20 UTC",
+      "entry_price": 106.19999694824219,
+      "exit_price": 111.4,
+      "size": 21.527590530675372,
+      "pnl_gbp": 111.94353645650472,
+      "pnl_pct": 4.896424859872741,
       "reason": "Price dropped below EMA20"
     }
   ]
