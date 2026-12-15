@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12 06:13:35 UTC",
+  "last_updated": "2026-12-15 10:23:47 UTC",
   "starting_balance": 2000.0,
   "cash_balance": 2398.17,
   "equity": 2398.17,
@@ -302,8 +302,8 @@
     "[AMZN] ERROR: float division by zero",
     "[NVDA] ERROR: float division by zero",
     "[TSLA] ERROR: float division by zero",
-    "[META] Holding | Live \u00a3687.34 | Entry \u00a3615.79 | Unrealized \u00a30.00",
-    "[VOD.L] No position | \u00a3115.50 | EMA20 \u00a3114.95 | RSI 68.0",
+    "[META] ERROR: float division by zero",
+    "[VOD.L] No position | \u00a3121.40 | EMA20 \u00a3120.18 | RSI 73.7",
     "[BARC.L] ERROR: float division by zero",
     "[HSBA.L] ERROR: float division by zero"
   ],
