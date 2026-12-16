@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16 06:11:07 UTC",
+  "last_updated": "2026-12-16 21:26:56 UTC",
   "starting_balance": 2000.0,
   "cash_balance": 0.0,
   "equity": 2398.17,
@@ -306,11 +306,11 @@
     "[AAPL] ERROR: float division by zero",
     "[MSFT] ERROR: float division by zero",
     "[GOOGL] ERROR: float division by zero",
-    "[AMZN] ERROR: float division by zero",
+    "[AMZN] Holding | Live \u00a3250.29 | Entry \u00a3243.58 | Unrealized \u00a30.00",
     "[NVDA] ERROR: float division by zero",
     "[TSLA] ERROR: float division by zero",
-    "[META] ERROR: float division by zero",
-    "[VOD.L] BUY at \u00a3120.25 | Shares: 19.9432 | Stop: \u00a3118.45",
+    "[META] Holding | Live \u00a3677.91 | Entry \u00a3615.79 | Unrealized \u00a30.00",
+    "[VOD.L] Holding | Live \u00a3120.25 | Entry \u00a3120.25 | Unrealized \u00a30.00",
     "[BARC.L] ERROR: float division by zero",
     "[HSBA.L] ERROR: float division by zero"
   ],
