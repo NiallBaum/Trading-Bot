@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-17 01:51:20 UTC",
+  "last_updated": "2026-12-17 18:07:13 UTC",
   "starting_balance": 2000.0,
-  "cash_balance": 0.0,
-  "equity": 2398.17,
-  "total_return_pct": 19.91,
-  "total_trades": 27,
-  "wins": 15,
+  "cash_balance": 2453.02,
+  "equity": 2453.02,
+  "total_return_pct": 22.65,
+  "total_trades": 28,
+  "wins": 16,
   "losses": 12,
-  "win_rate": 55.6,
+  "win_rate": 57.1,
   "open_positions": [
     {
       "ticker": "META",
@@ -71,16 +71,20 @@
       "size": 0.0,
       "stop_loss": 352.3147927856445,
       "entry_time": "2026-07-09 19:19:03 UTC"
-    },
-    {
-      "ticker": "VOD.L",
-      "entry_price": 120.25,
-      "size": 19.943231477066416,
-      "stop_loss": 118.44624999999999,
-      "entry_time": "2026-12-16 06:11:07 UTC"
     }
   ],
   "recent_closed_trades": [
+    {
+      "ticker": "VOD.L",
+      "entry_time": "2026-12-16 06:11:07 UTC",
+      "exit_time": "2026-12-17 18:07:13 UTC",
+      "entry_price": 120.25,
+      "exit_price": 123.0,
+      "size": 19.943231477066416,
+      "pnl_gbp": 54.84388656193232,
+      "pnl_pct": 2.2869022869022735,
+      "reason": "RSI crossed above 70 (overbought)"
+    },
     {
       "ticker": "VOD.L",
       "entry_time": "2026-12-04 21:15:58 UTC",
@@ -289,28 +293,17 @@
       "pnl_gbp": 43.71249957137343,
       "pnl_pct": 1.9092066433026453,
       "reason": "Price dropped below EMA20"
-    },
-    {
-      "ticker": "VOD.L",
-      "entry_time": "2026-08-07 15:14:33 UTC",
-      "exit_time": "2026-08-10 14:11:35 UTC",
-      "entry_price": 120.25,
-      "exit_price": 117.0999984741211,
-      "size": 19.55220827370183,
-      "pnl_gbp": -61.589485896462975,
-      "pnl_pct": -2.6195438884647886,
-      "reason": "STOP_LOSS_HIT"
     }
   ],
   "activity_log": [
-    "[AAPL] ERROR: float division by zero",
-    "[MSFT] ERROR: float division by zero",
+    "[AAPL] Holding | Live \u00a3329.53 | Entry \u00a3313.10 | Unrealized \u00a30.00",
+    "[MSFT] Holding | Live \u00a3441.24 | Entry \u00a3380.59 | Unrealized \u00a30.00",
     "[GOOGL] ERROR: float division by zero",
-    "[AMZN] Holding | Live \u00a3250.29 | Entry \u00a3243.58 | Unrealized \u00a30.00",
+    "[AMZN] Holding | Live \u00a3260.05 | Entry \u00a3243.58 | Unrealized \u00a30.00",
     "[NVDA] ERROR: float division by zero",
     "[TSLA] ERROR: float division by zero",
-    "[META] Holding | Live \u00a3677.91 | Entry \u00a3615.79 | Unrealized \u00a30.00",
-    "[VOD.L] Holding | Live \u00a3120.25 | Entry \u00a3120.25 | Unrealized \u00a30.00",
+    "[META] Holding | Live \u00a3708.29 | Entry \u00a3615.79 | Unrealized \u00a30.00",
+    "[VOD.L] EXIT (RSI crossed above 70 (overbought)) at \u00a3123.00 | P&L: \u00a354.84 (+2.29%)",
     "[BARC.L] ERROR: float division by zero",
     "[HSBA.L] ERROR: float division by zero"
   ],
