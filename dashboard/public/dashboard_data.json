@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17 22:19:24 UTC",
+  "last_updated": "2026-12-18 17:55:42 UTC",
   "starting_balance": 2000.0,
   "cash_balance": 2453.02,
   "equity": 2453.02,
@@ -296,14 +296,14 @@
     }
   ],
   "activity_log": [
-    "[AAPL] Holding | Live \u00a3328.73 | Entry \u00a3313.10 | Unrealized \u00a30.00",
-    "[MSFT] Holding | Live \u00a3439.20 | Entry \u00a3380.59 | Unrealized \u00a30.00",
+    "[AAPL] Holding | Live \u00a3337.24 | Entry \u00a3313.10 | Unrealized \u00a30.00",
+    "[MSFT] Holding | Live \u00a3447.85 | Entry \u00a3380.59 | Unrealized \u00a30.00",
     "[GOOGL] ERROR: float division by zero",
-    "[AMZN] Holding | Live \u00a3259.43 | Entry \u00a3243.58 | Unrealized \u00a30.00",
+    "[AMZN] Holding | Live \u00a3265.08 | Entry \u00a3243.58 | Unrealized \u00a30.00",
     "[NVDA] ERROR: float division by zero",
-    "[TSLA] ERROR: float division by zero",
-    "[META] Holding | Live \u00a3703.80 | Entry \u00a3615.79 | Unrealized \u00a30.00",
-    "[VOD.L] No position | \u00a3123.00 | EMA20 \u00a3121.74 | RSI 70.0",
+    "[TSLA] Holding | Live \u00a3389.83 | Entry \u00a3394.01 | Unrealized \u00a3-0.00",
+    "[META] Holding | Live \u00a3713.41 | Entry \u00a3615.79 | Unrealized \u00a30.00",
+    "[VOD.L] No position | \u00a3124.45 | EMA20 \u00a3124.09 | RSI 77.2",
     "[BARC.L] ERROR: float division by zero",
     "[HSBA.L] ERROR: float division by zero"
   ],
