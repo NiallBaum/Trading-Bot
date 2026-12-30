@@ -1,5 +1,5 @@
 {
-  "balance": 0.0,
+  "balance": 2442.3982897584165,
   "positions": {
     "META": {
       "entry_price": 615.7949829101562,
@@ -54,12 +54,6 @@
       "size": 0.0,
       "stop_loss": 352.3147927856445,
       "entry_time": "2026-07-09 19:19:03 UTC"
-    },
-    "VOD.L": {
-      "entry_price": 127.05000305175781,
-      "size": 19.307496361726614,
-      "stop_loss": 125.14425300598144,
-      "entry_time": "2026-12-24 19:17:58 UTC"
     }
   },
   "last_candle_time": {
@@ -74,9 +68,9 @@
     "HSBA.L": "2026-07-09 16:15:00+01:00",
     "MSFT": "2026-07-09 13:45:00-04:00"
   },
-  "total_trades": 28,
+  "total_trades": 29,
   "wins": 16,
-  "losses": 12,
+  "losses": 13,
   "closed_trades": [
     {
       "ticker": "AMZN",
@@ -385,6 +379,17 @@
       "pnl_gbp": 54.84388656193232,
       "pnl_pct": 2.2869022869022735,
       "reason": "RSI crossed above 70 (overbought)"
+    },
+    {
+      "ticker": "VOD.L",
+      "entry_time": "2026-12-24 19:17:58 UTC",
+      "exit_time": "2026-12-30 19:58:31 UTC",
+      "entry_price": 127.05000305175781,
+      "exit_price": 126.5,
+      "size": 19.307496361726614,
+      "pnl_gbp": -10.619181920752453,
+      "pnl_pct": -0.4329028245152809,
+      "reason": "Price dropped below EMA20"
     }
   ]
 }
