@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30 19:58:31 UTC",
+  "last_updated": "2026-12-31 00:52:19 UTC",
   "starting_balance": 2000.0,
   "cash_balance": 2442.4,
   "equity": 2442.4,
@@ -296,14 +296,14 @@
     }
   ],
   "activity_log": [
-    "[AAPL] ERROR: float division by zero",
-    "[MSFT] ERROR: float division by zero",
+    "[AAPL] Holding | Live \u00a3339.98 | Entry \u00a3313.10 | Unrealized \u00a30.00",
+    "[MSFT] Holding | Live \u00a3462.17 | Entry \u00a3380.59 | Unrealized \u00a30.00",
     "[GOOGL] ERROR: float division by zero",
     "[AMZN] ERROR: float division by zero",
     "[NVDA] ERROR: float division by zero",
     "[TSLA] ERROR: float division by zero",
     "[META] ERROR: float division by zero",
-    "[VOD.L] EXIT (Price dropped below EMA20) at \u00a3126.50 | P&L: \u00a3-10.62 (-0.43%)",
+    "[VOD.L] No position | \u00a3126.50 | EMA20 \u00a3126.88 | RSI 43.7",
     "[BARC.L] ERROR: float division by zero",
     "[HSBA.L] ERROR: float division by zero"
   ],
